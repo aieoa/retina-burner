@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      {% include head.html %}
+      {% include common-imports.html %}
+
+    <style>
+
+      glitch-pages {
+        height: 100%;
+      }
+
+    </style>
+
+  </head>
+
+  <body class="fullbleed" style="background: url(/img/test4-web.jpg) center top no-repeat fixed;
+                                 background-size: cover;
+                                 overflow-y: auto;">
+
+    {% include common-body.html %}
+
+    {{ content }}
+  </body>
+
+</html>

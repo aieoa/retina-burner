@@ -1,0 +1,63 @@
+
+<!--
+  >>
+  >>     |             |     |
+  >>     |    ,---.,---|,---.|---.
+  >>     |    |   ||   |`---.|   |
+  >>     `---'`---'`---'`---'`---'
+  >>                    // Niklas Klügel
+  >>
++4>>
+  >>  Made in Bavaria by fat little elves - since 1983.
+  >>  ================================================
++5>>
+  >> MOST UGLY & RETARDED HTML/CSS/JS CODE AWARD, YAY!
+
+-->
+
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1, user-scalable=yes">
+
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+
+  <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
+  <link rel="stylesheet" href="{{ "/css/common.css" | prepend: site.baseurl }}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" />
+
+<!-- Social Sharing Plugin -->
+<script type="text/javascript" src="{{ "/js/jquery.min.js" | prepend: site.baseurl }}"></script>
+<script type="text/javascript" src="{{ "/js/jquery.socialshareprivacy.min.js" | prepend: site.baseurl }}"></script>
+<script type="application/x-social-share-privacy-settings">
+  {"path_prefix":"/",
+  "layout":"line",
+  "image":"img",
+  "css_path": "{{ "css/jquery.socialshareprivacy.min.css" | prepend: site.baseurl }}",
+  "services":{
+              "buffer":{"status":false},
+              "delicious":{"status":false},
+              "disqus":{"status":false},
+              "flattr":{"status":false},
+              "hackernews":{"status":false},
+              "linkedin":{"status":false},
+              "mail":{"status":false},
+              "pinterest":{"status":false},
+              "reddit":{"status":false},
+              "stumbleupon":{"status":false},
+              "xing":{"status":false},
+              "fbshare":{"status":false}
+            }
+  }
+</script>
+
+<!-- featherlight for images -->
+<link href="{{ "/css/featherlight.min.css" | prepend: site.baseurl }}" type="text/css" rel="stylesheet" title="Featherlight Styles" />
+<script src="{{ "/js/featherlight.min.js" | prepend: site.baseurl }}" type="text/javascript" charset="utf-8"></script>
+
+<script type="text/javascript">
+$(document).ready(function () {
+    $('.share').socialSharePrivacy();
+});
+</script>

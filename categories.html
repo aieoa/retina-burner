@@ -1,0 +1,32 @@
+---
+layout: default
+title: Tags
+permalink: /categories/
+---
+
+
+<div style="font-size: 40px;">
+  {% include header.html %}
+</div>
+
+<div style="width: 100%;">
+  <div style="width: 50%; padding: 20px;  background: #FFF;   margin-left: auto ;
+  margin-right: auto;">
+
+  <h1>Directory listing </h1>
+
+  {% for category in site.categories %}
+  <h2 id="{{ category | first }}">/{{ category | first }}</h2>
+    <div class="post-card">
+        {% for posts in category %}
+          {% for post in posts %}
+              <a href="{{ post.url }}">
+                <h4 class="card-content">{{ post.title }} <br><small>{{ post.date | date: "%Y/%m/%d" }}</small></h4>
+              </a>
+          {% endfor %}
+        {% endfor %}
+    </div>
+  {% endfor %}
+
+  </div>
+</div>

@@ -1,0 +1,11 @@
+# Site settings
+title: v4nt4bl4ck.com - music, dev, research
+email: v4nt4bl4ckout(at)gmail.com
+short-description: piep
+description: music, dev, research
+baseurl: "" # the subpath of your site, e.g. /blog/
+url: "https://v4nt4bl4ck.com" # the base hostname & protocol for your site
+
+
+# Build settings
+markdown: kramdown
