@@ -1,5 +1,5 @@
 # RETINA BURNER
-#todo: update content here: 
+
 A Lit (lit.dev) based theme for Jekyll — modernized from the original Polymer 1.0 version
 * simple glitched-out blog
 * heavy mod, based on [lodsb](https://github.com/lodsb/retina-burner) which in turn is based on [sukso96100](https://github.com/sukso96100/jekyll-polymer)
@@ -16,7 +16,7 @@ http://v4nt4bl4ck.org
 GIMP -> Filter -> Map -> Displace(d) Selfie of [M. H.](https://www.linkedin.com/in/marie-hoffmann-33160323/)
 
 
-#License
+# License
 MIT
 
 
@@ -36,7 +36,7 @@ bundle exec jekyll serve
 
 Deployment is automated via GitHub Actions (`.github/workflows/deploy.yml`):
 every push to `main`/`master` builds the site with Jekyll 4 and publishes it
-to GitHub Pages. The `CNAME` file keeps the custom domain `v4nt4bl4ck.com`.
+to GitHub Pages. The `CNAME` file keeps the custom domain `v4nt4bl4ck.com` or whatever your domain is.
 
 One-time setup:
 
