@@ -1,21 +1,18 @@
-#RETINA BURNER
+# RETINA BURNER
 #todo: update content here: 
 A Lit (lit.dev) based theme for Jekyll — modernized from the original Polymer 1.0 version
 * simple glitched-out blog
-* heavy mod, based on https://github.com/sukso96100/jekyll-polymer, Youngbin Han (sukso96100@gmail.com)
+* heavy mod, based on [lodsb](https://github.com/lodsb/retina-burner) which in turn is based on [sukso96100](https://github.com/sukso96100/jekyll-polymer)
 * 2026: migrated from Polymer 1.0 / bower to Lit 3 web components (js/components.js), no build step
 * SocialSharePrivacy included (https://github.com/panzi/SocialSharePrivacy)
 
-Trashy site using Lit web components on top of jekyll stolen from [lodsb](https://github.com/lodsb/retina-burner) who stole from [sukso96100](https://github.com/sukso96100/jekyll-polymer), but I had to Claude Fable 5 (Medium effort) update the maintened-only Polymer with Lit. 
 
 
-#Preview
+# Preview
 http://v4nt4bl4ck.org
 
-#Background
 
-
-##Background
+# Background
 GIMP -> Filter -> Map -> Displace(d) Selfie of [M. H.](https://www.linkedin.com/in/marie-hoffmann-33160323/)
 
 

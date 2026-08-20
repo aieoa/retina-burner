@@ -18,8 +18,8 @@ $background-color: #fdfdfd;
 $brand-color:      #2a7ae2;
 
 $grey-color:       #828282;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark:  darken($grey-color, 25%);
+$grey-color-light: #e8e8e8; // was lighten($grey-color, 40%)
+$grey-color-dark:  #424242; // was darken($grey-color, 25%)
 
 // Width of the content area
 $content-width:    800px;

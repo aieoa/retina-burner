@@ -126,19 +126,19 @@ class MainPage extends LitElement {
       text-align: center;
       overflow: hidden; /* keep drop-in/rise-in transforms from creating scroll space */
     }
-    .lodsb_header {
+    .aieoa_header {
       width: 100%;
       text-align: center;
       animation: drop-in 0.5s ease-out;
     }
-    .lodsb_header img {
+    .aieoa_header img {
       height: auto;
       width: 100%;
       max-width: min(419px, 80vw);
       max-height: 30vh;
       object-fit: contain;
     }
-    .lodsb_footer {
+    .aieoa_footer {
       width: 100%;
       font-size: 30px;
       color: #aaa;
@@ -179,7 +179,7 @@ class MainPage extends LitElement {
     return html`
       <link rel="stylesheet" href="/css/font-awesome.min.css" />
       <div class="main_body">
-        <div class="lodsb_header">
+        <div class="aieoa_header">
           <img src="img/v4nt4bl4ck.png" alt="v4nt4bl4ck" />
         </div>
 
@@ -190,7 +190,7 @@ class MainPage extends LitElement {
         -->
         <div class="main_button" @click=${() => this._go(4)}>blog</div>
 
-        <div class="lodsb_footer">
+        <div class="aieoa_footer">
           <div class="aieoa_footer_elem">
             <a href="https://soundcloud.com/v4nt4bl4ck" class="main" target="_blank" rel="noopener"><i class="fa fa-soundcloud"></i></a>
           </div>
